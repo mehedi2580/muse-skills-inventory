@@ -1,0 +1,23 @@
+name: mobile_wallet_connect_check
+title: Mobile Wallet Connect Check
+description: Verify a mobile wallet connect modal at a phone viewport and each wallet app deep link against that wallet's official format before reporting mobile connect live, for use whenever adding or fixing EVM wallet connection on a site the user ships.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:041124bb-81f2-45ae-9181-e55c7e082dfe
+  - message:assistant-msg-65f1cf6d-95a4-f226-691e-37d24b7cc50a
+  - message:f0bdc37e-a902-4fff-9ff0-7978c5fc34fb
+  - message:assistant-msg-a59de7a3-c0d6-b581-9242-edf618901957
+  - message:716db5c9-0200-4d11-a23e-0522b7360ee3
+  - message:assistant-msg-01a292fa-8653-770e-bbb0-bd8c4d5e7072
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across mobile wallet connect additions or fixes in the window, the connect modal is rendered and inspected at a phone viewport before it is reported live, every wallet deep link is checked parameter by parameter against that wallet's official format, and any wallet or layout that could not be tested on a real phone is named as phone untested in the report rather than claimed working. A window with no such work is inconclusive rather than a success.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-12-20 mobile EVM wallet connect was reported live (message:assistant-msg-65f1cf6d-95a4-f226-691e-37d24b7cc50a) after a build pass, with only the Binance link flagged as phone untested. Minutes later the user reported the mobile version did not show properly (message:f0bdc37e-a902-4fff-9ff0-7978c5fc34fb) and a screenshot showed the modal cut off at the top because it rendered inside a backdrop blur header, which becomes the containing block for a fixed element. After that fix the user reported that tapping the Bitget option opened the Bitget website instead of the installed app (message:716db5c9-0200-4d11-a23e-0522b7360ee3), because required deep link parameters were missing. Skill search found a generic mobile friendly test and a Playwright webapp testing toolkit, neither of which covers fixed modal containing blocks, wallet deep link parameter checks, or naming phone untested wallets. The six failed tool calls in what-went-wrong.md carry no detail linking them to a reusable method, and the attestation refusals, preview card that would not open, and commit description preference are already covered by policy, alignment notes and memory, so no other proposal is made.'
+  review_after: 2027-01-20T02:30:00+00:00
+  reviewed_at: 2026-12-21T02:30:00+00:00
