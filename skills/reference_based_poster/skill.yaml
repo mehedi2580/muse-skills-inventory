@@ -1,0 +1,27 @@
+name: reference_based_poster
+title: Reference Based Poster
+description: Make a social post poster from a supplied reference image or an earlier approved poster in an established series, matching its composition while stripping copied credits, and check every corner before presenting it. Use whenever a poster or post image must follow a reference or an established brand layout.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:61b94db0-f00f-40bb-ad65-bad632173258
+  - message:assistant-msg-01a2742f-0f0a-7e37-905a-c4768ef02fe3
+  - message:111c2efc-054f-4088-a474-f28be6793f08
+  - message:assistant-msg-700f47c3-8cb6-771c-a7e7-a06354a7d1f9
+  - message:083e95c6-7afe-479b-be6d-632912bd4f53
+  - message:3af661e2-895a-4809-ba7c-42fd21536334
+  - message:2515dca1-96d4-4815-9dd2-334c88491ec5
+  - message:assistant-msg-f734bb43-46c0-3915-64bd-216cce5867e7
+  - message:5c2a095a-bbb8-407e-98a2-3c21e080b922
+  - message:assistant-msg-01a28375-211c-772d-8fbd-0386bfabc1d8
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across reference based poster batches in the window, every presented poster was generated with its named reference image passed to the generator, including an earlier approved poster opened from the workspace for an established series or brand layout rather than a layout recalled from memory, no presented poster carries a reference creator name, handle, photo, institution, date, event text or copied side text, the corner and micro text check happens before presentation rather than after, and no topic correction needs a second message because text, hashtags and image were swept together. A window with no such batch is inconclusive rather than a success.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-14 a poster described as following a supplied reference did not match it, the first reply defended it as style taken rather than copied, and the user corrected that every poster must follow the supplied reference posters (message:111c2efc-054f-4088-a474-f28be6793f08). The redone batch of nine then carried copied creator, institution, date and event credits on five posters, caught only after presentation (message:assistant-msg-700f47c3-8cb6-771c-a7e7-a06354a7d1f9). On 2026-12-15 the same pattern recurred in milder form. A topic mismatch was fixed piecemeal across three user corrections covering wording, hashtags and the image subject, and one of four new posters again carried copied side text caught minutes after presentation (message:assistant-msg-f734bb43-46c0-3915-64bd-216cce5867e7). Skill search found generic image prompting and a paid poster service, neither of which covers passing the actual reference, stripping its credits, checking corners before presenting, or sweeping a topic correction across the whole post. The single media tool failure carries no detail linking it to a method, and the repeated stale draft updates are proactive cadence rather than a poster method, so no other proposal is made. Updated 2026-12-18 after the first test of this skill: a same day community poster followed its named reference with the corner check stated up front, but a brand series poster was generated from a remembered layout instead of an earlier approved poster and the user had to redirect to those earlier posters, after which the redo matched one. The skill now names an established series layout as a reference and requires opening and passing the earlier approved poster.'
+  review_after: 2027-01-01T02:33:00+00:00
+  reviewed_at: 2026-12-18T02:33:00+00:00
