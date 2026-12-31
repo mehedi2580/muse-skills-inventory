@@ -1,0 +1,74 @@
+name: complete_code_audit
+title: Complete Code Audit
+description: Audit a named branch, feature or automated review in one complete pass and send the first report at full detail, never a headline list and never opening with no big bug, with every numbered finding in the user language as Ki dekhba, Kokhon hobe and Fix korle ke hobe in easy complete sentences plus confirmed or unconfirmed, your own verdict on each reviewer finding, and the exact visible trade-off stated before a numbered fix is approved, for use whenever the user asks whether a branch or feature has bugs or issues, what the reviewers found, or what a listed issue means or fixing it would do.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:418fe3bc-ebef-4635-99e1-36340782c10c
+  - message:55338ad5-a5a4-4060-92f7-d5edca9e9940
+  - message:dac063a7-656b-4900-90be-c0fda1f8c5c5
+  - message:8383b38b-ae58-47cd-850f-44ee8cfab038
+  - message:54b9316e-645f-4ab0-8da7-cd4edce13f82
+  - message:assistant-msg-01a2a982-4105-73a5-9ee8-138e331d1824
+  - message:assistant-msg-01a2a987-22c4-7fd6-88b1-06b82037eb32
+  - message:assistant-msg-5dbd2553-32bb-1b13-faf5-4dee654e667a
+  - message:7997f5de-ed08-435c-93fe-0d02553f348a
+  - message:assistant-msg-1282ba8c-6358-aa5b-2c73-e2672ed7d065
+  - message:8814147d-5c37-473d-8705-4827ab666121
+  - message:f055a1f3-0ee4-4404-8be1-945661d768d7
+  - message:7dd96d62-f960-4e1f-ae37-b3cd8897612c
+  - message:cf83956e-f7e2-4f4c-9e50-d4f455ba315b
+  - message:c7430aaf-c0fb-4fe4-9c4e-3b88b44d3fd2
+  - message:assistant-msg-01a2b0ad-7a7a-75d8-ba4f-1cacf88ba1ea
+  - message:0947e7a5-87f8-4732-8108-cf7c98ed7097
+  - message:assistant-msg-01a2b0b9-3ea1-7a35-8f47-df3dec97b4bb
+  - message:ecfeb33d-a632-44d0-8bc8-938b3cb8bbdb
+  - message:assistant-msg-01a2b16c-d841-7536-a051-1c370c465567
+  - message:assistant-msg-01a2b23c-3e34-7eb9-8715-0744c55dd91d
+  - message:208d5d0c-3460-4eba-8125-590ee9ed3a9d
+  - message:assistant-msg-da951cc8-65cd-0608-75c6-fb0f5eeb397e
+  - message:assistant-msg-01a2b2d6-6bec-7f1d-8f6c-a8f4614e43d1
+  - message:3c3e785d-d9d8-40f1-be75-e7c4548b57f7
+  - message:assistant-msg-01a2b115-4218-706f-a626-f94c1a2961f8
+  - message:assistant-msg-957e2122-6913-3562-fa69-8f2e4c742af6
+  - message:e3481f87-e5ce-439d-84ef-91353882cc1a
+  - message:assistant-msg-9ec43679-42e9-9295-14a4-08d997d9bdb3
+  - message:6f13308f-d38a-4d9c-ab5c-e2236efdc376
+  - message:assistant-msg-39035070-7b51-ed40-0501-2e08ffe4ae36
+  - message:b93515d8-bdf0-49c5-b18f-ee5e54301ac5
+  - message:assistant-msg-a01f97c7-978d-2239-9d5f-6346e10ecd8f
+  - message:48eba559-698a-45fa-9697-247b1caf4c11
+  - message:d26e3094-a3e4-4716-ba5a-167f1c6f2ea8
+  - message:assistant-msg-401821dd-ed6b-d7a2-a65c-722107fbfbe0
+  - message:42e25998-3e9a-484a-8c09-6e160af11fa0
+  - message:assistant-msg-818d1df7-9998-c9fd-7efd-830dc5ff96e6
+  - message:a6524ad9-1f17-4d81-a5de-c827220b9cc1
+  - message:assistant-msg-81436381-7b3d-569c-cc77-294f4669d33d
+  - message:66fef652-67d1-4571-80f7-472132b1e721
+  - message:assistant-msg-807f1564-e503-d746-4087-8851e6bd4232
+  - message:5e38fe4e-6801-4e48-aa28-c5534325244f
+  - message:assistant-msg-0d2465d6-909f-3970-0fad-688feb2fa353
+  - message:assistant-msg-a2703f4d-f0c7-0a9d-8a26-b2ead5fa38bf
+  - message:assistant-msg-2c033f81-ebcb-ef78-eb7a-fe633d15743b
+  - message:1a3a752f-f896-4148-9a6d-a716470f8112
+  - message:assistant-msg-0f34e493-254b-b6b8-0e75-e58151e49773
+  - message:4bd72339-1981-4773-842d-620f09106aed
+  - message:assistant-msg-f6467ca9-65c2-ff3e-1880-f4e255da9e6c
+  - message:c1e08346-711b-4e02-bf0a-39a707acf5a4
+  - message:817c474a-a295-4315-8dfe-44a4b70051a8
+  - message:1e0bc8de-c63b-41c2-beb9-934e127a6848
+  - message:bd2d8813-c0d8-46f3-a33a-6bae20ddb4dc
+  - message:assistant-msg-bb449fc7-57f7-b63d-11b3-3a033365ba8e
+  - message:assistant-msg-3c836af9-925b-4b12-b20f-279197bcf004
+  - message:14bd87ad-fcfd-4018-905f-1269c39a23c6
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across branch or feature audits in the window, the first report lists every finding from one complete pass grouped as confirmed, suspected, pre-existing or by design, no later round surfaces issues that the first pass should have caught without owning the miss, no code-read suspicion is presented as a confirmed bug, and after fixes the whole scope is re-audited against the original list before it is called clean. The first report also names every small limit individually with no catch-all line and no opening assurance of no crash or no big issue, fixes are separable by group against a recorded user-confirmed working anchor, and a crashing fix round is restored to that anchor before anything is re-applied. Every numbered finding carries where it shows, its trigger or test steps, confirmed or unconfirmed status and what a fix changes, in the first report and in any full details answer, with long lists sent as a document or several messages instead of labels. Remaining lists exclude disproven, declined and already fixed items on the original numbering, a nothing else answer comes only from a fresh sweep of the current head, test steps name only settings verified to exist, and a narrow scope assurance is verified in code before pushing or building. A window with no audit is inconclusive rather than a success. A delegated audit is relayed at the detail it arrived with, as a document or several messages when long, never compressed into a headline list. Each finding starts easy first with what the user will see or that nothing visible changes, one concrete example, and internal terms only after that. The delegation brief requires four labelled lines per finding and those lines are relayed without rewriting into a summary. A pre-send check confirms every numbered item carries all four parts before the first report is sent, with no headline list first and no no big bug opener. Reviewer findings carry an own verdict of real, optional or no visible effect in the first list, a check request does not trigger a fresh review over a completed one, and the exact visible trade-off of a numbered fix, including any size, speed or stopped behaviour change, is stated before the user approves it.
+    window_days: 30
+  needs_review: false
+  rationale: On 2026-12-24 evening two feature branches were audited in repeated rounds. Each round reported one or two minor issues, or said there were no more, and the next user question surfaced more, until the user said to list every issue at once instead of only after repeated asking (message:54b9316e-645f-4ab0-8da7-cd4edce13f82) and predicted more issues would appear after the fixes (message:8383b38b-ae58-47cd-850f-44ee8cfab038). A code-read suspicion about a paused animation was presented as an issue and the user video showed it did not happen, drawing the question of where the bug was found (message:dac063a7-656b-4900-90be-c0fda1f8c5c5), and internal element names needed explaining by screen location (message:55338ad5-a5a4-4060-92f7-d5edca9e9940). Delegated audits returned long numbered lists that the main report compressed into short lists still labelled as everything (message:assistant-msg-5dbd2553-32bb-1a13-faf5-4dee654e667a). Skill search found a Babylon.js specific code review skill with automatic fixing and a production security audit skill, neither of which teaches one complete pass over a feature life cycle, evidence grouping, presenting delegated findings untruncated, or re-auditing against the original list. The managed named_scope_change_gate governs what may change and deployment_build_status_check governs shipping status, so neither covers audit completeness. The four failed exec calls in what-went-wrong.md carry no detail linking them to a reusable method. Updated 2026-12-26. The new audit skill was exercised the same day and partly held, with a 21 item list in one report after the user asked for everything at once (message:7997f5de-ed08-435c-93fe-0d02553f348a), but it opened with an assurance of no crash or big issue and hid the small limits behind one catch-all final item (message:assistant-msg-1282ba8c-6358-aa5b-2c73-e2672ed7d065). The user then had to ask whether more issues remained and what the small limits were (message:f055a1f3-0ee4-4404-8be1-945661d768d7, message:7dd96d62-f960-4e1f-ae37-b3cd8897612c). Fixing everything under a do not break the current state condition (message:8814147d-5c37-473d-8705-4827ab666121) produced a crash the user reported (message:cf83956e-f7e2-4f4c-9e50-d4f455ba315b), and the user finally had the audit and crash fixes removed to return to a named build with no issues (message:c7430aaf-c0fb-4fe4-9c4e-3b88b44d3fd2). The skill now names small limits individually, forbids the opening assurance and any promise not to break the working state, records the confirmed working anchor, separates confirmed fixes from suspected and limit fixes, and restores the anchor first after a regression. Skill search found generic regression triage and revert skills that do not cover this audit fix discipline. The 18 failed tool calls in what-went-wrong.md carry no detail linking them to a reusable method. Updated 2026-12-27. The audit exercised the day before collapsed to label lists. The 21 items arrived as headlines only (message:assistant-msg-01a2b0ad-7a7a-75d8-ba4f-1cacf88ba1ea), a request for full details on the rest (message:0947e7a5-87f8-4732-8108-cf7c98ed7097) got the headlines repeated (message:assistant-msg-01a2b0b9-3ea1-7a35-8f47-df3dec97b4bb), and the user walked the list number by number, phone testing as he went. Items he reported not happening, starting with the playlist item (message:ecfeb33d-a632-44d0-8bc8-938b3cb8bbdb), kept reappearing in remaining lists (message:assistant-msg-01a2b16c-d841-7536-a051-1c370c465567). Asked what else existed beyond the known list, the answer was that nothing big remained (message:assistant-msg-01a2b23c-3e34-7eb9-8715-0744c55dd91d) with no fresh sweep, and after he said to check (message:208d5d0c-3460-4eba-8125-590ee9ed3a9d) nineteen more items numbered 22 to 40 appeared as headlines (message:assistant-msg-da951cc8-65cd-0608-75c6-fb0f5eeb397e). A test step named a settings art option (message:assistant-msg-01a2b2d6-6bec-7f1d-8f6c-a8f4614e43d1) that the user reported does not exist (message:3c3e785d-d9d8-40f1-be75-e7c4548b57f7). A cover cache fix was assured to clear only the edited song (message:assistant-msg-01a2b115-4218-706f-a626-f94c1a2961f8) and then corrected to clearing all cover cache after the build had started (message:assistant-msg-957e2122-6913-3562-fa69-8f2e4c742af6). The skill now requires the four part finding format, a status ledger on the original numbering, a fresh sweep before any nothing else answer, verified settings paths, and blast radius verification before a narrow scope assurance. Skill search found generic code audit and explanation skills that do not cover this presentation and ledger discipline. The seven failed exec calls in what-went-wrong.md carry no detail linking them to a reusable method. Updated 2026-12-28. The four part contract added the day before still failed at the relay step. Three delegated audits returned full numbered findings and each reached the user as a headline list (message:e3481f87-e5ce-439d-84ef-91353882cc1a, message:assistant-msg-9ec43679-42e9-9295-14a4-08d997d9bdb3, message:6f13308f-d38a-4d9c-ab5c-e2236efdc376, message:assistant-msg-39035070-7b51-ed40-0501-2e08ffe4ae36, message:b93515d8-bdf0-49c5-b18f-ee5e54301ac5, message:assistant-msg-a01f97c7-978d-2239-9d5f-6346e10ecd8f), and the user then asked for more detail and for single numbers explained more easily (message:48eba559-698a-45fa-9697-247b1caf4c11, message:d26e3094-a3e4-4716-ba5a-167f1c6f2ea8). The skill now names relay compression as the failure and requires easy first wording in the first report, and its description says relay without compressing into labels. On 2026-12-28 four first audit reports again reached the user as headline lists, some opening with an assurance of no big bug, and each drew a request for full details explained more easily (message:assistant-msg-401821dd-ed6b-d7a2-a65c-722107fbfbe0, message:42e25998-3e9a-484a-8c09-6e160af11fa0, message:assistant-msg-818d1df7-9998-c9fd-7efd-830dc5ff96e6, message:a6524ad9-1f17-4d81-a5de-c827220b9cc1, message:assistant-msg-81436381-7b3d-569c-cc77-294f4669d33d, message:66fef652-67d1-4571-80f7-472132b1e721, message:assistant-msg-807f1564-e503-d746-4087-8851e6bd4232, message:5e38fe4e-6801-4e48-aa28-c5534325244f). The four part contract already existed, so the change is mechanical rather than another restatement. The delegation brief must now require each finding back in four labelled lines in the user language, those lines are relayed without rewriting, and a pre-send check counts items and parts and rejects a headline list or a no big bug opener before sending. Updated 2026-12-30. The first report again arrived as a headline list three times in one day, once opening with no big bug, and each drew a request for full details explained easily, with per number probes after that. The correct Ki dekhba, Kokhon, Fix korle form appeared only after the user challenged a compressed reviewer list, which shows the form is known but not applied first. The body contract already existed, so the description now carries the exact first report form, since the description is what every conversation sees. Two gaps the body did not cover also recurred. Reviewer findings were relayed as headlines with the verdict left to follow-up questions, and two numbered fixes were approved on their benefit alone, then reverted after the phone showed a smaller rise and no animation on fast scroll. The skill now requires an own verdict per reviewer finding and the exact visible trade-off before a numbered fix is approved.
+  review_after: '2027-01-29T00:42:00+00:00'
+  reviewed_at: '2026-12-30T00:42:00+00:00'
