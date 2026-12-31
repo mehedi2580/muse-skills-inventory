@@ -1,47 +1,54 @@
-# Muse Skills Inventory
+# Agent Skills Collection
 
-Inventory of custom skills kept and removed during a cleanup on 2027-01-01,
-with install scripts for both sets.
+A categorized collection of 5,551 agent skills, organized by topic so
+anyone can browse and install only the categories they need.
 
-## Counts
+## Categories
 
-- Total custom skills before cleanup: 5,721
-- Kept: 477
-- Removed: 5,244
-- Built-in skills: 59 (not included, not removed)
+See [INDEX.md](INDEX.md) for the full category index with every skill.
 
-## Install kept skills (477)
+- agency-personas (282)
+- agent-automation (159)
+- agent-personas (401)
+- android-mobile (217)
+- backend-api-database (117)
+- business-finance-legal (126)
+- cloud-devops-infra (309)
+- commands (344)
+- crypto-web3 (167)
+- data-ai-ml (471)
+- image-design-ui (1,133)
+- loops (18)
+- marketing-seo-social (238)
+- miscellaneous (526)
+- mods (2)
+- research-education (33)
+- security (71)
+- testing-review-quality (261)
+- video-audio-media (393)
+- web-frontend (49)
+- writing-docs (234)
+
+## Install
 
 ```bash
 git clone https://github.com/mehedi2580/muse-skills-inventory.git
 cd muse-skills-inventory
-bash install.sh            # installs into ~/workspace/custom-skills
-bash install.sh /path/to/custom-skills   # or a custom destination
+
+bash install.sh all                 # install every category
+bash install.sh crypto-web3         # install one category
+bash install.sh android-mobile web-frontend
+bash install.sh --dest /path/to/custom-skills all
 ```
 
-The kept skill files live in `skills/`. A few binary assets (png/woff2)
-are stored base64-encoded as `*.b64`; `install.sh` decodes them.
-Generated `__pycache__` files are not included.
+Skills install into `~/workspace/custom-skills` by default. A few binary
+assets are stored base64-encoded as `*.b64`; the install script decodes
+them. Six media files over 2 MB are listed in
+`excluded-large-files.txt` and are not included.
 
-## Install removed skills (5,244)
+## Sources
 
-Removed skills were originally installed from many public repositories
-(see `SOURCES.md`). To re-install them from those sources:
-
-```bash
-bash install-removed.sh    # installs into ~/workspace/custom-skills
-```
-
-Only names in `removed-skills.txt` are copied, and offensive playbooks
-are always skipped. Exact per-skill source mapping was not recorded for
-every skill, so skills from smaller/custom sources may not be restored.
-
-## Files
-
-- `skills/` — the 477 kept skill folders
-- `install.sh` — install kept skills
-- `install-removed.sh` — re-install removed skills from original sources
-- `kept-skills.txt` — 477 kept skill names
-- `removed-skills.txt` — 5,244 removed skill names
-- `categories.txt` — category counts for all 5,721 custom skills
-- `SOURCES.md` — where the skills originally came from
+Skills come from public open-source repositories; see
+[SOURCES.md](SOURCES.md). Each skill keeps its original license terms
+where provided in its folder. 170 skill names whose original files
+could not be located are listed in `not-included.txt`.

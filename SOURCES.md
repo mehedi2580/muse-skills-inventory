@@ -1,8 +1,7 @@
 # Skill sources
 
-The 5,721 custom skills were installed over time from many public
-repositories, not one single source. Known bulk sources from install
-history:
+Skills in this collection come from many public repositories.
+Known bulk sources:
 
 - `sickn33/agentic-awesome-skills` — 2,871 skills (2026-11-21).
   Offensive playbooks (pentest-tools, src-hunter,
@@ -29,7 +28,3 @@ history:
   `jamiepine/voicebox` (.agents/skills), GitHub Spec Kit, and smaller
   batches/custom-built skills from official docs.
 
-Exact per-skill source mapping was not recorded for every skill, so
-`install-removed.sh` clones the known bulk sources and copies only the
-names in `removed-skills.txt`. Skills from smaller/custom sources may
-not be restored by the script.

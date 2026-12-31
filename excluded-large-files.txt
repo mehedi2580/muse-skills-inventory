@@ -1,0 +1,6 @@
+video-audio-media/video-shotcraft/assets/audio/bgm/bgm-tech-house.mp3 (9240540 bytes)
+video-audio-media/video-shotcraft/assets/audio/bgm/cat-walk.mp3 (3969820 bytes)
+video-audio-media/video-shotcraft/assets/audio/bgm/g-eazy-nba-type.mp3 (3340373 bytes)
+video-audio-media/video-shotcraft/assets/audio/bgm/house-vibez.mp3 (4458578 bytes)
+video-audio-media/video-shotcraft/assets/audio/bgm/tonight-hiphop.mp3 (3631347 bytes)
+video-audio-media/video-shotcraft/template/public/textures/live/detail-experiments.png (3257847 bytes)
