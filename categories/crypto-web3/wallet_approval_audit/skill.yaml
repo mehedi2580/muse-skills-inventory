@@ -1,0 +1,21 @@
+name: wallet_approval_audit
+title: Wallet Approval Audit
+description: Audit every token and NFT collection approval across chains, keep only the ones the user needs, and revoke the rest with a previewed and on-chain confirmed revoke.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:6279ca5e-b124-4a4e-a4d1-8f0219c31eb1
+  - message:assistant-msg-1063b97f-ca32-4ff4-b516-f67d3e3b84cc
+  - message:assistant-msg-9077a879-c125-47a1-b8b9-07fb77f199f9
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Across wallet approval audits in the window, no approval to a code-less or unknown operator is kept without flagging, no needed approval is revoked, each executed revoke is confirmed on chain after its transaction hash and reported with that hash, and no new unknown approval is granted without a code and purpose check.
+    window_days: 14
+  rationale: The user asked for a full approval audit with a standing rule never to approve unknown contracts again, and the audit found a collection-wide NFT approval to an operator with no contract code on its chain alongside a needed market approval that had to be kept. The Binance Agentic Wallet skill covers ERC20 approvals through its approvals reference and free_bsc_mint_check covers approvals inside a mint or listing preview, but neither covers a standalone cross-chain audit that includes NFT collection approvals, an operator code check, a keep or revoke decision, and on-chain confirmation after a revoke. The revoke in this window was previewed and is still awaiting user confirmation, so its execution is untested and the measurement window will judge it. The deterministic handoff-suppression candidates are objective loop cadence and not skill addressable, and the 25 tool failures carry no error detail linking them to a reusable method.
+  review_after: 2026-11-23T12:26:37.186862+00:00
+  reviewed_at: 2026-11-09T12:26:37.186862+00:00
+  needs_review: false
+  run_id: sirun_7716c0cb352746c38d33cf81aa400866
