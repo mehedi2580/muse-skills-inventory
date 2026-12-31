@@ -1,0 +1,41 @@
+2184	Other/miscellaneous
+775	cct-* bulk pack
+282	agency-* persona pack
+269	AI-agent/automation/prompt (other)
+252	Design (other)
+148	Marketing/SEO/sales/social (other)
+141	Writing/docs/content (other)
+141	Test/review/audit (other)
+127	azure-*
+114	Backend/API/DB (other)
+103	Data/AI/ML
+97	Cloud/DevOps/infra
+88	Web frontend/Next.js/Vercel
+88	Other stack/language/platform
+81	Project/product/management
+61	Media/video/audio/image (other)
+58	Debug/refactor/test/CI/perf
+58	hunt-*
+56	Security (other)
+51	GitHub/Git/PR/review/audit
+50	Games/3D/animation
+49	UI/poster design
+48	Remotion/video/audio/transcribe
+44	Web backend/API/DB
+38	Legal/compliance
+36	General: browser/research/docs/shopping
+32	boring-*
+30	HR/education/career
+29	Health/fitness
+24	Finance/accounting/business
+24	odoo-*
+20	Business verticals (real-estate/travel/etc)
+20	creativeclaw-*
+19	Image/poster/X-social
+19	Python (scripts/whisper/bot)
+16	Crypto/Web3/NFT/wallet
+15	Android/Kotlin/mobile
+14	MCP/prompt/skill-meta
+8	Spec Kit/planning
+7	Rust (OpenShare core)
+5	Telegram bot
