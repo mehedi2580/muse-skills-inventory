@@ -15,8 +15,8 @@ with install scripts for both sets.
 ```bash
 git clone https://github.com/mehedi2580/muse-skills-inventory.git
 cd muse-skills-inventory
-./install.sh            # installs into ~/workspace/custom-skills
-./install.sh /path/to/custom-skills   # or a custom destination
+bash install.sh            # installs into ~/workspace/custom-skills
+bash install.sh /path/to/custom-skills   # or a custom destination
 ```
 
 The kept skill files live in `skills/`. A few binary assets (png/woff2)
@@ -29,7 +29,7 @@ Removed skills were originally installed from many public repositories
 (see `SOURCES.md`). To re-install them from those sources:
 
 ```bash
-./install-removed.sh    # installs into ~/workspace/custom-skills
+bash install-removed.sh    # installs into ~/workspace/custom-skills
 ```
 
 Only names in `removed-skills.txt` are copied, and offensive playbooks
